@@ -33,6 +33,9 @@ import {
 } from "rgthree/common/media/svgs.js";
 import {createElement, queryAll, query} from "rgthree/common/utils_dom.js";
 
+// @ts-ignore
+import * as lora_loader_stack from "./lora_loader_stack.js";
+
 export enum LogLevel {
   IMPORTANT = 1,
   ERROR,
